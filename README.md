@@ -2,7 +2,7 @@
 
 A modern, visually appealing Flutter application designed for digital magazines and news publications. This project focuses on clean editorial layouts, strong typography hierarchy, and smooth user navigation between article categories.
 
-
+---
 
 ## 📸 Screenshots
 
@@ -12,7 +12,7 @@ A modern, visually appealing Flutter application designed for digital magazines 
 
 *(Add your screenshots to an `assets/screenshots` folder and update the image paths above).*
 
-
+---
 
 ## ✨ Key Features & Design Highlights
 
@@ -21,7 +21,7 @@ A modern, visually appealing Flutter application designed for digital magazines 
 * **Modular Widget Structure:** Reusable Flutter components for article cards, author badges, reading time indicators, and bookmark buttons.
 * **Rich Media Integration:** Optimized image loading for high-resolution article headers and featured media.
 
-
+---
 
 ## 🛠️ Tech Stack & Dependencies
 
@@ -32,7 +32,7 @@ A modern, visually appealing Flutter application designed for digital magazines 
   * `google_fonts` – Custom typography for editorial headlines and body text
   * `cached_network_image` – Efficient article cover image loading
 
-
+---
 
 ## 🚀 Getting Started
 
