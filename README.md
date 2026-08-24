@@ -10,7 +10,6 @@ A modern, visually appealing Flutter application designed for digital magazines 
 | :---: | :---: | :---: |
 | <img src="assets/screenshots/home.png" width="200" /> | <img src="assets/screenshots/categories.png" width="200" /> | <img src="assets/screenshots/article.png" width="200" /> |
 
-*(Add your screenshots to an `assets/screenshots` folder and update the image paths above).*
 
 ---
 
